@@ -8,7 +8,8 @@ export default function Bowler() {
   const [runs, setRuns] = useState(0);
 
   const handleDotBall = () => {
-    setDotBalls(dotBalls + 1);
+    const dot = dotBalls + 1;
+    setDotBalls(dot);
   };
 
   const handleWideBall = () => {

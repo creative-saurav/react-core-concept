@@ -1,8 +1,10 @@
 
-import './App.css';
 import Counter from './Counter';
 import Batsman from './Batsman';
 import Bowler from './Bowler';
+import Users from './Users'
+import './App.css';
+
 
 function App() {
  function handleClick(){
@@ -18,6 +20,7 @@ function App() {
     <>
       
       <h4>Vite + React</h4>
+      <Users></Users>
       <Bowler></Bowler>
 
 
